@@ -47,9 +47,9 @@ if ingredients_list:
         st.success('Your Smoothie is ordered, ' +name_on_order+'!', icon="✅")
 
 if ingredients_list:
-    ingredients_string =''
+  ingredients_string =''
   
-    for fruit_chosen in ingredients_lists:
-      ingredients_string += fruit_chosesn +''
-      smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon")
-      sf_df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
+  for fruit_chosen in ingredients_lists:
+    ingredients_string += fruit_chosesn +''
+    smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon")
+    sf_df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
