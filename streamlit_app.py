@@ -47,4 +47,5 @@ if ingredients_list:
         st.success('Your Smoothie is ordered, ' +name_on_order+'!', icon="✅")
 
 smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon")  
-st.text(smoothiefroot_response)
+st.text(smoothiefroot_response.json())
+sf_df = st.dataframe(data=smoothiefoot_response.json(), use_container_width = True)
